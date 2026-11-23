@@ -10,6 +10,8 @@ Drop-in for the device tree at `device/xiaomi/redwood-kernel`.
 - `dtbo.img`: redwood overlay, `BOARD_PREBUILT_DTBOIMAGE`
 - `modules/`: the vendor and GKI modules loaded in first stage init, signed by this build, and
   `modules.load` in load order; `BOARD_VENDOR_RAMDISK_KERNEL_MODULES` and `_LOAD`
+- `vendor_dlkm/`: modules netmgrd removes and reloads from `/vendor/lib/modules` itself
+  (`rmnet_offload`), so they can't stay in first stage; `BOARD_VENDOR_KERNEL_MODULES`
 - `kernel-headers/`: UAPI headers for building vendor userspace, `TARGET_KERNEL_SOURCE`
 
 The dtb rides in vendor_boot (`BOARD_INCLUDE_DTB_IN_BOOTIMG`, header v3); it is not appended to
