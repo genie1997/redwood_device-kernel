@@ -3,7 +3,7 @@
 Prebuilt kernel for Xiaomi `redwood` (POCO X5 Pro 5G).
 Drop-in for the device tree at `device/xiaomi/redwood-kernel`.
 
-    6.12.96-Vajra-Neo-2.7
+    6.12.96-Vajra-Neo-2.8
 
 - `Image`: kernel (android16-6.12), picked up by `LOCAL_KERNEL` in device.mk
 - `dtb/`: Yupik SoC base dtb, `BOARD_PREBUILT_DTBIMAGE_DIR`; mkbootimg takes it as `--dtb`
@@ -18,7 +18,7 @@ The dtb rides in vendor_boot (`BOARD_INCLUDE_DTB_IN_BOOTIMG`, header v3); it is 
 `Image`. The modules keep their signature, so they must not be stripped again
 (`BOARD_DO_NOT_STRIP_VENDOR_RAMDISK_MODULES`).
 
-    Image sha256 6b5f12beab910910b0c31731e3c5a5221842018b167a14fcb7e2ab64d57e8119
+    Image sha256 d077bbafb56a0c989e59b5530038ef5ff388fde1810d3ba89b8e5cc620bfa9c2
 
 The headers are the UAPI the platform's vendor HALs are written against, the same set the 5.4
 kernel shipped here, which this kernel serves unchanged. From this tree by `make headers_install`:

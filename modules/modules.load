@@ -109,6 +109,7 @@ qti_qmi_sensor.ko
 qti_qmi_cdev.ko
 cpu_hotplug.ko
 cpu_voltage_cooling.ko
+bcl_pmic5.ko
 thermal-generic-adc.ko
 mi_thermal_interface.ko
 kryo_arm64_edac.ko
